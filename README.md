@@ -49,7 +49,7 @@ To start the terminal harness directly:
 
 ## Live URL
 
-- **Zoth Studio Workspace**: [https://zoth.nullai.tech](https://zoth.nullai.tech) ([Tool Route](https://zoth.nullai.tech/tools/muse-code-linux))
+- **Zoth Studio Workspace**: [https://zoth.tech](https://zoth.tech) ([Tool Route](https://zoth.tech/tools/muse-code-linux))
 
 ---
 
